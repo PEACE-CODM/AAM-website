@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AAM Restaurant — Pure Vegetarian Dining | Delhi NCR</title>
+  <meta
+    name="description"
+    content="AAM Restaurant in Paschim Vihar & across Delhi NCR. Pure vegetarian multi-cuisine dining featuring North Indian, Chinese, Continental & Jain-friendly specialties."
+  />
+
+  <!-- Google Fonts: Closest editorial serif & clean grotesque matches -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- External Stylesheet -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Custom Cursor Follower (Desktop) -->
+  <div class="cursor-follower" id="cursorFollower">View</div>
+
+  <!-- =========================================================
+       STICKY HEADER
+       ========================================================= -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand-logo" aria-label="AAM Restaurant Home">
+        <span class="brand-mark">AAM</span>
+        <span class="brand-sub">Pure Vegetarian</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#philosophy">Philosophy</a>
+        <a href="#cuisines">Cuisines &amp; Menu</a>
+        <a href="#experience">Experience</a>
+        <a href="#outlets">Outlets</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:+9185959xxxxx" class="header-phone">+91 85959xxxxx</a>
+        <button class="btn-primary open-reserve-modal" type="button">
+          <span>Reserve a Table</span>
+          <span aria-hidden="true">↗</span>
+        </button>
+        <button
+          class="mobile-toggle"
+          id="mobileToggle"
+          type="button"
+          aria-label="Open menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <nav class="mobile-nav">
+      <a href="#philosophy" class="mobile-link">Philosophy</a>
+      <a href="#cuisines" class="mobile-link">Cuisines &amp; Menu</a>
+      <a href="#experience" class="mobile-link">Experience</a>
+      <a href="#outlets" class="mobile-link">Outlets</a>
+      <a href="#faq" class="mobile-link">FAQ</a>
+    </nav>
+    <div style="margin-top: auto; display: flex; flex-direction: column; gap: 1rem;">
+      <button class="btn-primary open-reserve-modal" type="button" style="justify-content: center;">
+        Reserve a Table ↗
+      </button>
+      <p style="font-size: 0.85rem; color: var(--text-muted);">
+        Paschim Vihar, New Delhi · Open 12:00 PM – 11:30 PM
+      </p>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- =========================================================
+         1. MONUMENTAL HERO SECTION
+         ========================================================= -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-kicker">
+          <span class="pill-badge"><span class="pill-dot"></span> 100% Pure Vegetarian &amp; Jain Options</span>
+          <span>Paschim Vihar · Delhi NCR</span>
+          <span>★ 4.7 Rating (776+ Reviews)</span>
+        </div>
+
+        <h1 class="hero-title" aria-label="Tradition, Taste, and Pure Vegetarian Hospitality.">
+          <span class="hero-line-mask"><span class="hero-line">Tradition, Taste, and</span></span>
+          <span class="hero-line-mask"><span class="hero-line"><em>Pure Vegetarian</em></span></span>
+          <span class="hero-line-mask"><span class="hero-line">Hospitality.</span></span>
+        </h1>
+
+        <div class="hero-meta-row">
+          <p class="hero-subtitle">
+            Crafted for families, friends, and celebratory gatherings across Delhi NCR—uniting heirloom North Indian recipes, sizzling Asian platters, and dedicated Jain preparations under one roof.
+          </p>
+          <div class="hero-cta-group">
+            <button class="btn-primary open-reserve-modal" type="button">
+              <span>Book Your Table</span>
+              <span aria-hidden="true">↗</span>
+            </button>
+            <a href="#cuisines" class="btn-outline">Explore Menu</a>
+          </div>
+        </div>
+
+        <div class="hero-media-frame">
+          <img
+            id="heroParallaxImg"
+            src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=1800&q=85"
+            alt="AAM Restaurant signature vegetarian North Indian thali and curries served in warm brassware"
+          />
+          <div class="hero-caption-bar">
+            <span>G6, Block G, Pushkar Enclave · Paschim Vihar</span>
+            <span>Dine-In · Takeaway · Delivery · ₹1,500–₹1,800 for two</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         2. CONTINUOUS DUAL-TRACK MARQUEE TICKER
+         ========================================================= -->
+    <section class="marquee-section" aria-label="Highlights">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span class="marquee-item">100% Pure Vegetarian</span>
+          <span class="marquee-item"><em>Dedicated Jain Menu</em></span>
+          <span class="marquee-item">North Indian Classics</span>
+          <span class="marquee-item"><em>Sizzling Asian Platters</em></span>
+          <span class="marquee-item">Family Celebrations</span>
+          <span class="marquee-item"><em>18 Outlets Across Delhi NCR</em></span>
+        </div>
+        <div class="marquee-group" aria-hidden="true">
+          <span class="marquee-item">100% Pure Vegetarian</span>
+          <span class="marquee-item"><em>Dedicated Jain Menu</em></span>
+          <span class="marquee-item">North Indian Classics</span>
+          <span class="marquee-item"><em>Sizzling Asian Platters</em></span>
+          <span class="marquee-item">Family Celebrations</span>
+          <span class="marquee-item"><em>18 Outlets Across Delhi NCR</em></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3. SCROLL-SCRUBBED EDITORIAL STATEMENT
+         ========================================================= -->
+    <section class="statement-section" id="philosophy">
+      <div class="container">
+        <span class="eyebrow">Our Culinary Philosophy</span>
+        <p class="scrub-paragraph" id="scrubParagraph">
+          At AAM Restaurant, vegetarian dining is never a compromise—it is an abundant celebration of fresh seasonal produce, slow-simmered gravies, aromatic tandoor spices, and heartfelt warmth designed for every generation at your table.
+        </p>
+
+        <div class="pillars-grid">
+          <article class="pillar-card reveal-up">
+            <span class="pillar-num">01 / PURITY</span>
+            <h3>Strictly Pure Vegetarian</h3>
+            <p>
+              Dedicated vegetarian kitchens ensuring complete peace of mind for families, elders, and traditional diners across every course.
+            </p>
+          </article>
+          <article class="pillar-card reveal-up">
+            <span class="pillar-num">02 / INCLUSIVITY</span>
+            <h3>Thoughtful Jain Preparations</h3>
+            <p>
+              Specially curated Jain menu options crafted without root vegetables, preserving full richness and authentic spice balance.
+            </p>
+          </article>
+          <article class="pillar-card reveal-up">
+            <span class="pillar-num">03 / VARIETY</span>
+            <h3>Multi-Cuisine Mastery</h3>
+            <p>
+              From velvet Dal Makhani and stuffed naans to wok-tossed Chilli Paneer, Continental bakes, and handcrafted mocktails.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4. STICKY TUNNEL ZOOM SHOWCASE (CASA MOMO SIGNATURE)
+         ========================================================= -->
+    <section class="tunnel-section" id="experience">
+      <div class="tunnel-sticky-wrapper">
+        <div class="tunnel-media-box" id="tunnelBox">
+          <img
+            src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1800&q=85"
+            alt="Warm, inviting family dining room ambiance at AAM Restaurant"
+          />
+          <div class="tunnel-overlay-content">
+            <span class="eyebrow">The Dining Room</span>
+            <h2>Designed for Long Conversations &amp; Shared Plates</h2>
+            <p>
+              Plush family booths, warm ambient lighting, and attentive table service tailored for weekday lunches, milestone anniversaries, and festive dinners.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         5. INTERACTIVE MULTI-CUISINE MENU SHOWCASE
+         ========================================================= -->
+    <section class="menu-section" id="cuisines">
+      <div class="container">
+        <div class="section-header-flex">
+          <div>
+            <span class="eyebrow">Curated Offerings</span>
+            <h2 class="section-title">Multi-Cuisine <em>Signatures</em></h2>
+          </div>
+          <p style="max-width: 400px; color: var(--text-muted); font-size: 0.95rem;">
+            Filter across our kitchens or highlight dishes available in dedicated Jain preparations.
+          </p>
+        </div>
+
+        <div class="menu-controls">
+          <div class="filter-tabs" role="tablist" aria-label="Cuisine Categories">
+            <button class="filter-btn active" data-filter="all" type="button">All Courses</button>
+            <button class="filter-btn" data-filter="north-indian" type="button">North Indian</button>
+            <button class="filter-btn" data-filter="asian" type="button">Chinese &amp; Asian</button>
+            <button class="filter-btn" data-filter="starters" type="button">Tandoori &amp; Starters</button>
+            <button class="filter-btn" data-filter="beverages" type="button">Beverages &amp; Desserts</button>
+          </div>
+
+          <button class="jain-toggle" id="jainToggle" type="button" aria-pressed="false">
+            <span class="jain-indicator"></span>
+            <span>Jain-Friendly Only</span>
+          </button>
+        </div>
+
+        <div class="menu-grid" id="menuGrid">
+          <!-- Dish 1 -->
+          <article class="menu-card" data-category="north-indian" data-jain="true" data-cursor="Dish">
+            <div class="menu-img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=900&q=80"
+                alt="Shahi Paneer & Dal Makhani platter"
+                loading="lazy"
+              />
+              <span class="menu-badge">Jain Available</span>
+            </div>
+            <div class="menu-body">
+              <div class="menu-title-row">
+                <h3>AAM Signature Paneer Lababdar</h3>
+                <span class="menu-price">₹445</span>
+              </div>
+              <p class="menu-desc">
+                Cottage cheese cubes simmered in a velvety tomato-cashew reduction finished with cream and roasted kasuri methi.
+              </p>
+              <div class="menu-tags">
+                <span class="menu-tag">North Indian</span>
+                <span class="menu-tag">Chef's Special</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Dish 2 -->
+          <article class="menu-card" data-category="north-indian" data-jain="false" data-cursor="Dish">
+            <div class="menu-img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=900&q=80"
+                alt="Slow cooked Dal Makhani with butter naan"
+                loading="lazy"
+              />
+              <span class="menu-badge">24-Hr Slow Cooked</span>
+            </div>
+            <div class="menu-body">
+              <div class="menu-title-row">
+                <h3>Heirloom Dal Makhani &amp; Assorted Breads</h3>
+                <span class="menu-price">₹425</span>
+              </div>
+              <p class="menu-desc">
+                Whole black urad lentils simmered overnight over charcoal embers, finished with white butter and served with garlic or butter naan.
+              </p>
+              <div class="menu-tags">
+                <span class="menu-tag">North Indian</span>
+                <span class="menu-tag">Bestseller</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Dish 3 -->
+          <article class="menu-card" data-category="asian" data-jain="true" data-cursor="Dish">
+            <div class="menu-img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=900&q=80"
+                alt="Wok-tossed Chilli Paneer and crispy Asian platter"
+                loading="lazy"
+              />
+              <span class="menu-badge">Jain Available</span>
+            </div>
+            <div class="menu-body">
+              <div class="menu-title-row">
+                <h3>Wok-Tossed Chilli Paneer &amp; Asian Platter</h3>
+                <span class="menu-price">₹465</span>
+              </div>
+              <p class="menu-desc">
+                Crisp cottage cheese tossed with bell peppers, soy-chilli glaze, crispy spring rolls, and hakka noodles.
+              </p>
+              <div class="menu-tags">
+                <span class="menu-tag">Chinese &amp; Asian</span>
+                <span class="menu-tag">Sharing Platter</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Dish 4 -->
+          <article class="menu-card" data-category="starters" data-jain="true" data-cursor="Dish">
+            <div class="menu-img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=900&q=80"
+                alt="Chargrilled Tandoori Chaap and Paneer Tikka Platter"
+                loading="lazy"
+              />
+              <span class="menu-badge">Jain Available</span>
+            </div>
+            <div class="menu-body">
+              <div class="menu-title-row">
+                <h3>Tandoori Soya Chaap &amp; Kebab Platter</h3>
+                <span class="menu-price">₹525</span>
+              </div>
+              <p class="menu-desc">
+                Clay-oven roasted malai chaap, achari paneer tikka, and hara bhara kebabs served with mint chutney and pickled onions.
+              </p>
+              <div class="menu-tags">
+                <span class="menu-tag">Starters</span>
+                <span class="menu-tag">Group Favorite</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Dish 5 -->
+          <article class="menu-card" data-category="beverages" data-jain="true" data-cursor="Drink">
+            <div class="menu-img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=900&q=80"
+                alt="Handcrafted fruit mocktails and shakes"
+                loading="lazy"
+              />
+              <span class="menu-badge">Jain Friendly</span>
+            </div>
+            <div class="menu-body">
+              <div class="menu-title-row">
+                <h3>Mango Saffron Cooler &amp; Thick Shakes</h3>
+                <span class="menu-price">₹245</span>
+              </div>
+              <p class="menu-desc">
+                Alphonso mango nectar infused with Kashmiri saffron, crushed mint, and sparkling citrus alongside indulgent thick shakes.
+              </p>
+              <div class="menu-tags">
+                <span class="menu-tag">Beverages</span>
+                <span class="menu-tag">Refreshing</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Dish 6 -->
+          <article class="menu-card" data-category="beverages" data-jain="true" data-cursor="Dessert">
+            <div class="menu-img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1666190092159-3171cf0fbb12?auto=format&fit=crop&w=900&q=80"
+                alt="Warm Gulab Jamun and traditional Indian sweets"
+                loading="lazy"
+              />
+              <span class="menu-badge">Jain Friendly</span>
+            </div>
+            <div class="menu-body">
+              <div class="menu-title-row">
+                <h3>Sizzling Gulab Jamun &amp; Rabri</h3>
+                <span class="menu-price">₹265</span>
+              </div>
+              <p class="menu-desc">
+                Cardamom-scented khoya dumplings served warm over reduced saffron milk and toasted pistachios.
+              </p>
+              <div class="menu-tags">
+                <span class="menu-tag">Desserts</span>
+                <span class="menu-tag">Traditional</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         6. DARK INVERTED OUTLET & DELHI NCR PRESENCE SECTION
+         ========================================================= -->
+    <section class="outlets-section" id="outlets">
+      <div class="container">
+        <div class="outlets-grid">
+          <div class="outlet-info reveal-up">
+            <span class="eyebrow">Visit Us · Flagship &amp; NCR</span>
+            <h2>Paschim Vihar &amp; <em>18 Outlets</em> Across Delhi NCR</h2>
+            <p style="color: rgba(255, 240, 202, 0.78); max-width: 500px;">
+              Whether you are planning an intimate family dinner in West Delhi, a quick corporate lunch, or a birthday celebration, an AAM dining room is always close by.
+            </p>
+
+            <div class="outlet-detail-list">
+              <div class="outlet-detail-item">
+                <span>Flagship Address</span>
+                <strong>G6, Block G, Pushkar Enclave, Paschim Vihar, Delhi – 110063</strong>
+              </div>
+              <div class="outlet-detail-item">
+                <span>Opening Hours</span>
+                <strong>Daily: 12:00 PM – 11:30 PM</strong>
+              </div>
+              <div class="outlet-detail-item">
+                <span>Direct Reservations</span>
+                <strong><a href="tel:+9185959xxxxx">+91 85959xxxxx</a></strong>
+              </div>
+              <div class="outlet-detail-item">
+                <span>Average Cost &amp; Services</span>
+                <strong>₹1,500–₹1,800 for two · Dine-In, Takeaway &amp; Delivery</strong>
+              </div>
+            </div>
+
+            <div style="display: flex; flex-wrap: wrap; gap: 0.9rem; margin-top: 2rem;">
+              <button class="btn-light open-reserve-modal" type="button">
+                <span>Reserve Paschim Vihar</span>
+                <span aria-hidden="true">↗</span>
+              </button>
+              <a
+                href="https://maps.google.com/?q=G6,+Block+G,+Pushkar+Enclave,+Paschim+Vihar,+Delhi+110063"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-outline"
+                style="border-color: rgba(255,240,202,0.35); color: var(--bg-cream);"
+              >
+                Open in Google Maps ↗
+              </a>
+            </div>
+          </div>
+
+          <div class="reveal-up">
+            <div class="outlet-visual">
+              <img
+                src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1000&q=80"
+                alt="Evening hospitality and dining table setup at AAM Restaurant"
+                loading="lazy"
+              />
+            </div>
+
+            <div style="margin-top: 1.5rem;">
+              <span style="font-size: 0.78rem; letter-spacing: 0.14em; text-transform: uppercase; color: rgba(255,240,202,0.6);">
+                Popular NCR Neighbourhoods &amp; Dining Partners
+              </span>
+              <div class="ncr-pills">
+                <span class="ncr-pill">Paschim Vihar (4.7★)</span>
+                <span class="ncr-pill">Anand Vihar</span>
+                <span class="ncr-pill">Rajouri Garden</span>
+                <span class="ncr-pill">Pitampura</span>
+                <span class="ncr-pill">Faridabad</span>
+                <span class="ncr-pill">Swiggy Dineout</span>
+                <span class="ncr-pill">District Dining</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         7. GUEST REVIEWS & ACCORDION FAQ
+         ========================================================= -->
+    <section class="faq-section" id="faq">
+      <div class="container">
+        <div class="faq-grid">
+          <div class="reveal-up">
+            <span class="eyebrow">Guest Voices &amp; Details</span>
+            <h2 class="section-title">Loved by <em>Families</em> Across Delhi</h2>
+
+            <div class="rating-card">
+              <div class="rating-big">4.7</div>
+              <div>
+                <div style="color: var(--accent-warm); letter-spacing: 0.1em; font-size: 1rem;">★★★★★</div>
+                <strong style="display: block; font-size: 0.98rem; margin-top: 0.2rem;">
+                  Based on 776+ Verified Google Reviews
+                </strong>
+                <span style="font-size: 0.85rem; color: var(--text-muted);">
+                  AAM Restaurant · Paschim Vihar, New Delhi
+                </span>
+              </div>
+            </div>
+
+            <blockquote class="testimonial-quote">
+              “Finding a pure vegetarian restaurant where grandparents love the Dal Makhani and kids love the Chilli Paneer—with separate Jain options—makes AAM our default spot for every family birthday.”
+              <footer>— Verified Family Diner, Paschim Vihar</footer>
+            </blockquote>
+          </div>
+
+          <div class="reveal-up">
+            <span class="eyebrow">Frequently Asked</span>
+            <h3 style="font-family: var(--font-serif); font-size: 2rem; font-weight: 400; margin-bottom: 1.5rem;">
+              Plan Your Visit
+            </h3>
+
+            <div class="accordion">
+              <div class="accordion-item active">
+                <button class="accordion-trigger" type="button" aria-expanded="true">
+                  <span>Is AAM Restaurant 100% pure vegetarian?</span>
+                  <span class="accordion-icon">+</span>
+                </button>
+                <div class="accordion-content">
+                  <div class="accordion-inner">
+                    Yes. AAM Restaurant operates strictly as a 100% pure vegetarian multi-cuisine restaurant across all its outlets in Delhi NCR, ensuring dedicated vegetarian preparation standards.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <button class="accordion-trigger" type="button" aria-expanded="false">
+                  <span>Do you offer dedicated Jain food options?</span>
+                  <span class="accordion-icon">+</span>
+                </button>
+                <div class="accordion-content">
+                  <div class="accordion-inner">
+                    Yes, we feature an extensive selection of Jain-friendly dishes across North Indian, Tandoori starters, and Chinese courses prepared without onion, garlic, or root vegetables. Simply inform your server or select the Jain filter when ordering.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <button class="accordion-trigger" type="button" aria-expanded="false">
+                  <span>Can we host birthday parties, anniversaries, or group dinners?</span>
+                  <span class="accordion-icon">+</span>
+                </button>
+                <div class="accordion-content">
+                  <div class="accordion-inner">
+                    Absolutely. Our dining rooms are designed for families, college groups, and corporate gatherings. Call +91 85959xxxxx or use the table reservation button to arrange group seating and customized vegetarian platters.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <button class="accordion-trigger" type="button" aria-expanded="false">
+                  <span>Are dining offers available on Swiggy Dineout or District?</span>
+                  <span class="accordion-icon">+</span>
+                </button>
+                <div class="accordion-content">
+                  <div class="accordion-inner">
+                    Yes, AAM Restaurant partners with leading dining platforms including Swiggy Dineout and District for table bookings and seasonal dining privileges, alongside direct takeaway and home delivery.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <span class="eyebrow">Ready to Dine?</span>
+          <h2 class="footer-cta-title">Gather Around <em>Pure Vegetarian</em> Flavor.</h2>
+          <div style="margin-top: 1.75rem; display: flex; flex-wrap: wrap; gap: 0.9rem;">
+            <button class="btn-primary open-reserve-modal" type="button">
+              <span>Reserve a Table</span>
+              <span aria-hidden="true">↗</span>
+            </button>
+            <a href="tel:+9185959xxxxx" class="btn-outline">Call +91 85959xxxxx</a>
+          </div>
+        </div>
+
+        <div class="footer-cols">
+          <div class="footer-col">
+            <h4>Paschim Vihar</h4>
+            <ul>
+              <li>G6, Block G, Pushkar Enclave</li>
+              <li>Paschim Vihar, Delhi – 110063</li>
+              <li>12:00 PM – 11:30 PM Daily</li>
+              <li><a href="tel:+9185959xxxxx">+91 85959xxxxx</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Explore</h4>
+            <ul>
+              <li><a href="#philosophy">Culinary Philosophy</a></li>
+              <li><a href="#cuisines">Multi-Cuisine Menu</a></li>
+              <li><a href="#outlets">Delhi NCR Outlets</a></li>
+              <li><a href="#cuisines">Signature Dishes</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 AAM Restaurant · Pure Vegetarian Multi-Cuisine Dining, Delhi NCR.</span>
+        <span>Student Project Showcase · Non-Commercial Academic Demo · 18 Outlets Across Delhi &amp; Faridabad</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       TABLE RESERVATION MODAL
+       ========================================================= -->
+  <div class="modal-backdrop" id="reserveModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-box">
+      <button class="modal-close" id="closeModalBtn" type="button" aria-label="Close modal">✕</button>
+      <span class="eyebrow">Table Reservation</span>
+      <h3 id="modalTitle" style="font-family: var(--font-serif); font-size: 2.2rem; font-weight: 400; line-height: 1.1;">
+        Book Your Table at AAM
+      </h3>
+      <p style="font-size: 0.92rem; color: var(--text-muted); margin-top: 0.4rem;">
+        Instant confirmation for Paschim Vihar &amp; Delhi NCR outlets.
+      </p>
+
+      <form class="form-grid" id="bookingForm">
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="guestName">Full Name</label>
+            <input type="text" id="guestName" required placeholder="e.g., Aarav Sharma" />
+          </div>
+          <div class="form-group">
+            <label for="guestPhone">Phone Number</label>
+            <input type="tel" id="guestPhone" required placeholder="+91 98XXX XXXXX" />
+          </div>
+        </div>
+
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="outletSelect">Preferred Outlet</label>
+            <select id="outletSelect">
+              <option value="Paschim Vihar (Pushkar Enclave)">Paschim Vihar (Pushkar Enclave)</option>
+              <option value="Anand Vihar">Anand Vihar, Delhi</option>
+              <option value="Rajouri Garden">Rajouri Garden, Delhi</option>
+              <option value="Pitampura">Pitampura, Delhi</option>
+              <option value="Faridabad">Faridabad, NCR</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="guestCount">Party Size</label>
+            <select id="guestCount">
+              <option value="2 Guests">2 Guests</option>
+              <option value="4 Guests" selected>4 Guests (Family)</option>
+              <option value="6 Guests">6 Guests</option>
+              <option value="8+ Guests (Celebration)">8+ Guests (Celebration)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="bookingDate">Date</label>
+            <input type="date" id="bookingDate" required />
+          </div>
+          <div class="form-group">
+            <label for="bookingTime">Time Slot</label>
+            <select id="bookingTime">
+              <option value="01:00 PM (Lunch)">01:00 PM (Lunch)</option>
+              <option value="02:30 PM (Lunch)">02:30 PM (Lunch)</option>
+              <option value="07:30 PM (Dinner)">07:30 PM (Dinner)</option>
+              <option value="08:30 PM (Prime Dinner)" selected>08:30 PM (Prime Dinner)</option>
+              <option value="09:30 PM (Dinner)">09:30 PM (Dinner)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="dietaryNote">Dietary or Occasion Notes (Optional)</label>
+          <input
+            type="text"
+            id="dietaryNote"
+            placeholder="e.g., Jain menu required, Birthday table, High chair"
+          />
+        </div>
+
+        <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 0.4rem;">
+          <button type="submit" class="btn-primary" style="flex: 1; justify-content: center;">
+            Confirm Request ↗
+          </button>
+          <a
+            id="whatsappDirectBtn"
+            href="https://wa.me/9185959xxxxx?text=Hello%20AAM%20Restaurant%2C%20I%20would%20like%20to%20reserve%20a%20table."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-outline"
+            style="justify-content: center;"
+          >
+            WhatsApp Desk
+          </a>
+        </div>
+
+        <div class="booking-success" id="bookingSuccess"></div>
+      </form>
+    </div>
+  </div>
+
+  <!-- External JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
